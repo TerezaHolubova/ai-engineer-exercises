@@ -1,7 +1,7 @@
 # Checklist průběhu (žije v gitu; odškrtává /ukol a /tyden)
 
 ## Úkoly — Díl 1 (T1–T2)
-- [ ] 1.1 Refaktoring skriptu na typovaný modul (mypy + ruff čisté)
+- [x] 1.1 Refaktoring skriptu na typovaný modul (mypy + ruff čisté)
 - [ ] 1.2 Pydantic modely domény RAG + Settings
 - [ ] 1.3 Async fan-out se Semaphore
 - [ ] 1.4 Tenacity retry s backoffem (respx testy)

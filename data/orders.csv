@@ -1,0 +1,16 @@
+order_id,order_date,region,status,amount
+1001,2024-01-05,Praha,completed,1250.00
+1002,2024-01-08,Brno,completed,890.50
+1003,2023-12-30,Praha,completed,2100.00
+1004,2024-02-11,Ostrava,cancelled,450.00
+1005,2024-02-14,Brno,completed,1780.25
+1006,2024-03-02,Praha,pending,320.00
+1007,2024-03-15,Ostrava,completed,990.00
+1008,2024-01-22,Brno,completed,1340.75
+1009,2024-04-01,Praha,completed,560.00
+1010,2024-04-09,Ostrava,completed,2450.00
+1011,2023-11-15,Brno,completed,780.00
+1012,2024-05-20,Praha,completed,1120.40
+1013,2024-05-28,Ostrava,cancelled,300.00
+1014,2024-06-03,Brno,completed,1650.00
+1015,2024-06-18,Praha,completed,2000.00
