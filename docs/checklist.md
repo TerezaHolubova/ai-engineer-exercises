@@ -2,7 +2,7 @@
 
 ## Úkoly — Díl 1 (T1–T2)
 - [x] 1.1 Refaktoring skriptu na typovaný modul (mypy + ruff čisté)
-- [ ] 1.2 Pydantic modely domény RAG + Settings
+- [x] 1.2 Pydantic modely domény RAG + Settings
 - [ ] 1.3 Async fan-out se Semaphore
 - [ ] 1.4 Tenacity retry s backoffem (respx testy)
 - [ ] 1.5 Testovací kata: 15+ testů, coverage ≥ 80 %

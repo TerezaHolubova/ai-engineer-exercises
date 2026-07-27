@@ -8,3 +8,6 @@ repos:
     rev: v2.3.0
     hooks:
       - id: mypy          # typing
+        additional_dependencies:
+          - pydantic
+          - pydantic-settings
